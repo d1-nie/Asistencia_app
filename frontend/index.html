@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Registro de Asistencia</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>📋 Registro de Asistencia</h1>
+
+        <form id="asistenciaForm">
+            <label for="id_empleado">Nombre del empleado:</label>
+            <select id="id_empleado" name="id_empleado" required>
+                <option value="">-- Selecciona un empleado --</option>
+                <option value="1">Juan Pérez</option>
+                <option value="2">María Gómez</option>
+                <option value="3">Carlos Ramírez</option>
+                <option value="4">Ana López</option>
+            </select>
+
+            <div class="buttons">
+                <button type="button" id="entradaBtn" class="btn entrada">Registrar Entrada</button>
+                <button type="button" id="salidaBtn" class="btn salida">Registrar Salida</button>
+            </div>
+        </form>
+
+        <div id="mensaje"></div>
+    </div>
+
+    <script src="./JS/app.js"></script>
+</body> 
+
+</html>
